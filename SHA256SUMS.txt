@@ -1,0 +1,2 @@
+4cff8233ca28aa945cdc689899478b6bb5dd13940178d14dd856e0ca5bdb925d *data/vaccine_coldchain_dataset.csv
+fe74a3eb03482cb228e6ce54acd14bbdda3b54d159ba82037d7549f428142bd6 *generator/generate_vaccine_coldchain_dataset.js
