@@ -217,8 +217,8 @@ function main() {
     allRows = allRows.concat(generateBatchRows(b + 1, profile, days));
   }
 
-  const outDir = path.join(__dirname, "..");
-  const extractedDir = path.join(outDir, "generated"); // never overwrites data/
+  const outDir = __dirname;
+  const extractedDir = path.join(outDir, "generated"); // never overwrites the released CSV
   if (!fs.existsSync(extractedDir)) fs.mkdirSync(extractedDir, { recursive: true });
 
   const csv = toCsv(allRows);

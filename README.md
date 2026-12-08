@@ -8,8 +8,8 @@ proofs, `ColdChain` circuit). **No real shipment, patient or manufacturer data i
 
 | Path | Description |
 |---|---|
-| `data/vaccine_coldchain_dataset.csv` | The dataset used in the paper (reference copy) |
-| `generator/generate_vaccine_coldchain_dataset.js` | Node.js generator (no dependencies) |
+| `vaccine_coldchain_dataset.csv` | The dataset used in the paper (reference copy) |
+| `generate_vaccine_coldchain_dataset.js` | Node.js generator (no dependencies) |
 | `SHA256SUMS.txt` | Checksums of the CSV and the generator |
 
 ## Size
@@ -70,14 +70,14 @@ probability 0.08 (`Math.random() < 0.08`), so that both labels occur.
 ## Regenerating
 
 ```
-node generator/generate_vaccine_coldchain_dataset.js 60 10
+node generate_vaccine_coldchain_dataset.js 60 10
 ```
 
 Arguments: number of batches, days per batch (hourly records). Output goes to
-`generated/`, so the released file in `data/` is never overwritten.
+`generated/`, so the released CSV is never overwritten.
 
 The generator is **not seeded** (it uses `Math.random()`). A new run produces a dataset with
-the same structure and profiles, but different values. The CSV in `data/` is therefore the
+the same structure and profiles, but different values. The released CSV is therefore the
 reference copy; cite and verify against it (checksum above).
 
 ## Role in the paper
